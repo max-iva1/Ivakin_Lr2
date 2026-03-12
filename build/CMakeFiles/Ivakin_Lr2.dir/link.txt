@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/Ivakin_Lr2.dir/Ivakin_Lr2.cpp.o CMakeFiles/Ivakin_Lr2.dir/pipe.cpp.o CMakeFiles/Ivakin_Lr2.dir/KC.cpp.o -o Ivakin_Lr2
